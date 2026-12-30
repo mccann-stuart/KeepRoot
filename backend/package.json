@@ -36,7 +36,7 @@
 		"@mozilla/readability": "^0.6.0",
 		"@simplewebauthn/browser": "^13.3.0",
 		"@simplewebauthn/server": "^13.3.2",
-		"agents": "0.28.1",
+		"agents": "0.38.1",
 		"dompurify": "^3.5.0",
 		"fast-xml-parser": "^5.12.1",
 		"linkedom": "^0.18.13",
