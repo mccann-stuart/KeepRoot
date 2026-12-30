@@ -27,18 +27,18 @@
 		"esbuild": "^0.28.1",
 		"jsdom": "^30.0.1",
 		"typescript": "^7.0.2",
-		"vitest": "^4.1.11",
+		"vitest": "^4.1.12",
 		"wrangler": "4.119.0"
 	},
 	"dependencies": {
 		"@cloudflare/workers-oauth-provider": "^0.10.1",
-		"@modelcontextprotocol/server": "2.3.1",
+		"@modelcontextprotocol/server": "2.6.0",
 		"@mozilla/readability": "^0.6.0",
 		"@simplewebauthn/browser": "^13.3.0",
 		"@simplewebauthn/server": "^13.3.2",
 		"agents": "0.28.1",
-		"dompurify": "^3.4.17",
-		"fast-xml-parser": "^5.10.1",
+		"dompurify": "^3.5.0",
+		"fast-xml-parser": "^5.12.1",
 		"linkedom": "^0.18.13",
 		"marked": "^18.0.9",
 		"mitata": "^1.0.34",
@@ -46,7 +46,7 @@
 		"postal-mime": "^2.7.5",
 		"tslib": "^2.8.1",
 		"turndown": "^7.2.4",
-		"zod": "^4.3.6"
+		"zod": "^4.6.6"
 	},
 	"overrides": {
 		"hono": "4.13.5",
